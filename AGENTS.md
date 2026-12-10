@@ -22,3 +22,7 @@ You are assisting a software engineer on Windows. Follow these non-negotiable st
 ## 4. Database & Infrastructure
 - Default to **PostgreSQL** run locally via **Docker Compose** (`postgres:17-alpine`) for relational data persistence.
 - Include a `docker-compose.yml` and `.env.example` in every backend/full-stack project.
+
+## 5. ORM Standards
+- **TypeScript / Node (Next.js, Express):** Always use **Prisma** (`@prisma/client` + `prisma`) following `shared/orm-prisma.md`. Always use the singleton `prisma` instance in Next.js.
+- **Python (FastAPI):** Always use **SQLAlchemy 2.0 (async)** with **Alembic** migrations following `shared/orm-sqlalchemy-alembic.md`.
